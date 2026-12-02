@@ -38,14 +38,30 @@
         <url>https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager.hooks/issues</url>
     </issueManagement>
 
+    <repositories>
+        <repository>
+            <id>polarion-opensource</id>
+            <name>sbb.jfrog.io/artifactory/polarion-opensource-mvn</name>
+            <url>https://sbb.jfrog.io/artifactory/polarion-opensource-mvn</url>
+            <releases>
+                <enabled>true</enabled>
+                <updatePolicy>never</updatePolicy>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+                <updatePolicy>always</updatePolicy>
+            </snapshots>
+        </repository>
+    </repositories>
+
     <distributionManagement>
         <snapshotRepository>
-            <id>sonatype-central</id>
-            <url>https://central.sonatype.com/</url>
+            <id>jfrog_io</id>
+            <url>https://sbb.jfrog.io/artifactory/polarion-opensource-mvn</url>
         </snapshotRepository>
         <repository>
-            <id>sonatype-central</id>
-            <url>https://central.sonatype.com/</url>
+            <id>jfrog_io</id>
+            <url>https://sbb.jfrog.io/artifactory/polarion-opensource-mvn</url>
         </repository>
     </distributionManagement>
 
@@ -71,9 +87,6 @@
         <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
         <sonar-maven-plugin.version>5.9.0.7382</sonar-maven-plugin.version>
         <maven-gpg-plugin.version>3.2.8</maven-gpg-plugin.version>
-
-        <central-publishing-maven-plugin.version>0.12.0</central-publishing-maven-plugin.version>
-        <central-publishing-maven-plugin.autoPublish>true</central-publishing-maven-plugin.autoPublish>
 
         <!-- Sonar and JaCoCo -->
         <jacoco.version>0.8.16</jacoco.version>
@@ -172,25 +185,6 @@
                                 </goals>
                             </execution>
                         </executions>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-
-        <profile>
-            <id>central-publishing</id>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>org.sonatype.central</groupId>
-                        <artifactId>central-publishing-maven-plugin</artifactId>
-                        <version>${central-publishing-maven-plugin.version}</version>
-                        <extensions>true</extensions>
-                        <configuration>
-                            <publishingServerId>sonatype-central</publishingServerId>
-                            <autoPublish>${central-publishing-maven-plugin.autoPublish}</autoPublish>
-                            <waitUntil>published</waitUntil>
-                        </configuration>
                     </plugin>
                 </plugins>
             </build>
