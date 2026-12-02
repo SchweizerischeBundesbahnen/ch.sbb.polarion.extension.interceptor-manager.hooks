@@ -164,7 +164,7 @@ jobs:
   # Attach the built hook JARs to the GitHub Release page
   upload-release-assets:
     needs: build
-    if: ${{ needs.build.outputs.is_release == 'true' }}
+    if: ${{ needs.build.outputs.is_release == 'true' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/heads/release-v')) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
