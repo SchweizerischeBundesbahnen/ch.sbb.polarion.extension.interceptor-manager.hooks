@@ -272,7 +272,7 @@
             <groupId>com.polarion.platform.repository</groupId>
             <artifactId>platform-repository</artifactId>
             <version>${polarion.version}</version>
-            <scope>test</scope>
+            <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>ch.sbb.polarion.extensions</groupId>
