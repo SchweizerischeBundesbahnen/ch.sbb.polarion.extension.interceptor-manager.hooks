@@ -1,5 +1,16 @@
 # Changelog
 
+## [7.0.0](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager.hooks/compare/v6.2.1...v7.0.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* the hooks require Polarion 2612 and interceptor-manager 8.0.0 or later.
+
+### Features
+
+* build against Polarion 2612 ([#177](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager.hooks/issues/177)) ([79b1087](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager.hooks/commit/79b1087b3ae459a5368ad0f0aeeaeb8639a6a3e2)), closes [#176](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager.hooks/issues/176)
+
 ## [6.2.1](https://github.com/SchweizerischeBundesbahnen/ch.sbb.polarion.extension.interceptor-manager.hooks/compare/v6.2.0...v6.2.1) (2026-12-05)
 
 
